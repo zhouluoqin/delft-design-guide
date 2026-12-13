@@ -405,8 +405,10 @@ body:has(dialog[open]) {
   }
 }
 @media print {
-  .main-column :is(p, h2, h3, li, figure) {
-    opacity: 1 !important;
-    clip-path: none !important;
+  main[data-flying] .flight {
+    display: none;
+  }
+  main[data-flying] :is(.masthead, .landing, article) {
+    visibility: visible !important;
   }
 }

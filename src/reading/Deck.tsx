@@ -120,7 +120,7 @@ export function Deck({ chapters, current, pick }: Props) {
                   aria-current={current === item ? 'true' : undefined}
                   aria-controls="main"
                   onPointerEnter={(e) => {
-                    if (e.pointerType !== 'touch' && !document.querySelector('main[data-flying]'))
+                    if (e.pointerType !== 'touch')
                       setPeek({ item, origin: center(e.currentTarget), keyboard: false })
                   }}
                   onPointerMove={tilt}

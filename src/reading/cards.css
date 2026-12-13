@@ -246,16 +246,6 @@
 .peek .method-icon {
   transform: translateY(-30%) scale(0.77);
 }
-.peek .flight-name {
-  opacity: 1;
-  animation: read-name 0.19s ease-out 0.065s backwards;
-}
-@keyframes read-name {
-  from {
-    opacity: 0;
-    transform: translateY(0.4em);
-  }
-}
 .catalog,
 .identity,
 .reading-shell > main,
@@ -282,7 +272,7 @@
 main[data-flying] .flight {
   display: block;
 }
-main[data-flying] :is(header, article) {
+main[data-flying] .landing {
   visibility: hidden;
 }
 .flight .stock {
@@ -313,7 +303,6 @@ main[data-flying] :is(header, article) {
   line-height: 1.25;
   text-wrap: balance;
   align-content: center;
-  opacity: 0;
 }
 @media (width < 70rem) {
   .catalog {
